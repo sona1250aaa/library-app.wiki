@@ -1,0 +1,9 @@
+# User
++ 도서관 사용자를 등록 할 수 있어야 한다.
+  + HTTP Method: POST
+  + HTTP Path: /user
+  + HTTP Body: JSON
+    +ex) {"name": String (null 불가능),
+          "age" : Integer
+         } 
+
