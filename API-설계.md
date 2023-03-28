@@ -6,4 +6,5 @@
     +ex) {"name": String (null 불가능),
           "age" : Integer
          } 
+  + 결과 반환 x (HTTP.Status =200 OK)
 
