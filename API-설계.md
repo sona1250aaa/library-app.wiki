@@ -8,11 +8,12 @@
          } 
   + 결과 반환 x (HTTP.Status =200 OK)
 + 도서관 사용자 조회
-  +  HTTP Method: GET
-  +  HTTP Path: /user
-  +  HTTP Body: JSON
-    + ex) ex) { "id":  Long,
+  + HTTP Method: GET
+  + HTTP Path: /user
+  + 쿼리: 없음
+  + 결과반환  
+         [{ "id":  Long,
           "name": String (null 불가능),
           "age" : Integer
-         } 
+         }] 
 
