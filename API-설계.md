@@ -23,6 +23,15 @@
          [{ "id":  Long,
           "name": String (변경해야 하는 이름이 들어온다),
          }] 
+         }] 
++ 도서관 사용자를 삭제 할 수 있어야 한다.
+  + HTTP Method: DELETE
+  + HTTP Path: /user
+  + 쿼리:
+    + 문자열 name(삭제되어야 하는 사용자의 이름)
+  + 결과반환 x(HTTP Status 200 ok)
+
+
 
 
 
