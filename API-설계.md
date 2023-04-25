@@ -16,4 +16,13 @@
           "name": String (null 불가능),
           "age" : Integer
          }] 
++ 도서관 사용자 이름을 업데이트 할 수 있어야 한다.
+  + HTTP Method: PUT
+  + HTTP Path: /user
+  + HTTP Body: (JSON)  
+         [{ "id":  Long,
+          "name": String (변경해야 하는 이름이 들어온다),
+         }] 
+
+
 
