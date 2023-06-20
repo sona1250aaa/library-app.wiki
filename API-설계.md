@@ -3,7 +3,7 @@
   + HTTP Method: POST
   + HTTP Path: /user
   + HTTP Body: JSON
-    + {"name": String (null 불가능),
+     {"name": String (null 불가능),
           "age" : Integer
          } 
   + 결과 반환 x (HTTP.Status =200 OK)
@@ -30,6 +30,7 @@
   + 쿼리:
     + 문자열 name(삭제되어야 하는 사용자의 이름)
   + 결과반환 x(HTTP Status 200 ok)
+
 # Book
 + 도서관에 책을 등록할 수 있다.
   + HTTP Method: POST
