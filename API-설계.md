@@ -7,6 +7,7 @@
           "age" : Integer
          } 
   + 결과 반환 x (HTTP.Status =200 OK)
+
 + 도서관 사용자 조회
   + HTTP Method: GET
   + HTTP Path: /user
@@ -16,6 +17,7 @@
           "name": String (null 불가능),
           "age" : Integer
          }] 
+
 + 도서관 사용자 이름을 업데이트 할 수 있어야 한다.
   + HTTP Method: PUT
   + HTTP Path: /user
@@ -39,6 +41,7 @@
          [{ "name": String //책의 이름
          }] 
   + 결과반환 x(HTTP Status 200 ok)
+
 + 사용자가 책을 빌릴 수 있고 다른 사용자가 해당 책을 대여 했으면, 대여 불가능
   + HTTP Method: POST
   + HTTP Path: /book/loan
@@ -47,6 +50,16 @@
             "bookName": String //책의 이름      
          }] 
   + 결과반환 x(HTTP Status 200 ok)
+
++ 사용자가 빌린 책을 반납 할 수 있어야 한다
+  + HTTP Method: PUT
+  + HTTP Method: POST
+  + HTTP Body: (JSON)
+         [{ "userName": String //대여유저의 이름
+            "bookName": String //책의 이름      
+         }] 
+  + 결과반환 x(HTTP Status 200 ok)
+
 
 
 
