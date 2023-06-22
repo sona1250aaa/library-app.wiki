@@ -53,7 +53,7 @@
 
 + 사용자가 빌린 책을 반납 할 수 있어야 한다
   + HTTP Method: PUT
-  + HTTP Method: POST
+  + HTTP Path: /book/return
   + HTTP Body: (JSON)
          [{ "userName": String //대여유저의 이름
             "bookName": String //책의 이름      
